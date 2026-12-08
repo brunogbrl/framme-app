@@ -2,6 +2,11 @@
 
 Todas as atualizações oficiais do **Framme App** são registradas aqui.
 
+## [v.1.0.3] - 2026-12-08
+
+### Correções
+- **Atualização automática silenciosa 100% confiável:** corrigida a execução em segundo plano do instalador no Windows para fechar o aplicativo, aplicar a atualização na mesma pasta e reabrir automaticamente na versão mais recente.
+
 ## [v.1.0.2] - 2026-12-08
 
 ### Melhorias e correções
