@@ -2,6 +2,12 @@
 
 Todas as atualizações oficiais do **Framme App** são registradas aqui.
 
+## [v.1.0.1] - 2026-12-08
+
+### Novidades
+- **Instalador oficial para Windows (`FrammeApp-Setup-1.0.1.exe`):** assistente em português com atalhos no Menu Iniciar e Área de Trabalho, registro em *Aplicativos Instalados* do Windows, opção de iniciar junto com o sistema e desinstalador limpo.
+- **Atualizador automático compatível com instalador:** baixa e aplica novas versões silenciosamente preservando todas as suas configurações e predefinições.
+
 ## [v.1.0.0] - 2026-12-08
 
 ### Novidades

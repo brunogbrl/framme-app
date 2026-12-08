@@ -45,21 +45,19 @@ Prévias ao vivo respeitando suas cores atuais, com variações lado a lado (*Ca
 
 Não precisa instalar nada além do próprio aplicativo — ele já vem pronto em um único arquivo para **Windows 10 / 11 (64 bits)**.
 
-1. **Baixe o aplicativo:**
+1. **Baixe o instalador:**
    - Acesse a página de **[Releases (Última versão)](https://github.com/brunogbrl/framme-app/releases/latest)**.
-   - Na seção **Assets** (no final da página), clique em **`Framme App.exe`** para baixar.
-2. **Salve em uma pasta fixa (recomendado):**
-   - Mova o `Framme App.exe` para uma pasta de sua preferência (por exemplo, `Documentos\Framme App` ou na Área de Trabalho).
-   - *(Dica: você pode clicar com o botão direito no arquivo → **Fixar na barra de tarefas** ou **Criar atalho**).*
-3. **Abra o aplicativo:**
-   - Dê um duplo clique em **`Framme App.exe`**.
+   - Na seção **Assets** (no final da página), clique em **`FrammeApp-Setup-1.0.1.exe`** (ou o arquivo `FrammeApp-Setup-*.exe` mais recente) para baixar.
+2. **Instale o Framme App:**
+   - Dê um duplo clique no instalador baixado.
    - Se o Windows exibir o aviso **Windows protegeu o computador (SmartScreen)**, clique em **"Mais informações"** e depois em **"Executar assim mesmo"**.
-4. **Conecte o seu display Framme:**
-   - Plugue o cabo USB do seu display **Framme** no computador.
+   - Siga o assistente em português (ele cria atalho no Menu Iniciar, na Área de Trabalho e registra o app no Windows sem precisar de administrador).
+3. **Conecte o seu display Framme:**
+   - Abra o **Framme App** e plugue o cabo USB do seu display no computador.
    - O aplicativo reconhece a tela automaticamente no **Dashboard**.
    - Se o display estiver instalado invertido no gabinete, mude **Orientação** para **Invertido (180°)** no Dashboard.
-5. **Atualizações automáticas:**
-   - Sempre que você abrir o Framme App, ele verifica automaticamente se há uma versão nova disponível e permite atualizar com 1 clique (ou manualmente em **Configurações → Atualizações**).
+4. **Atualizações automáticas:**
+   - Sempre que você abrir o Framme App, ele verifica automaticamente se há uma versão nova disponível e baixa/instala a atualização com 1 clique (ou manualmente em **Configurações → Atualizações**).
 
 ---
 
