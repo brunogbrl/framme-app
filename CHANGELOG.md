@@ -1,0 +1,20 @@
+# Novidades — Framme App
+
+Todas as atualizações oficiais do **Framme App** são registradas aqui.
+
+## [v.1.0.0] - 2026-12-08
+
+### Novidades
+- **Lançamento oficial do Framme App:** aplicativo standalone (`Framme App.exe`) pronto para usar no Windows 10/11 sem instalações adicionais.
+- **Atualizações automáticas:** verifica novas versões ao abrir o aplicativo, mostra as novidades e atualiza o `Framme App.exe` com 1 clique.
+- **Estatísticas do PC personalizáveis:**
+  - 5 modelos prontos (*Clássico*, *Cartões*, *Gamer*, *Minimalista*, *Medidores*).
+  - Editor interativo com **Biblioteca de Widgets por tópicos**: *App ativo*, *Player de mídia*, *FPS*, *Temperatura GPU*, *Uso GPU*, *Clock/W*, *VRAM*, *CPU*, *RAM*, *Relógio (com segundos)*, *Data (com dia da semana)*, **Clima local**, **Criptomoeda**, **Moeda / Câmbio**, **Imagem (JPG/PNG)** e **Texto com Emojis**.
+  - 5 formatos visuais (*Cartão*, *Barra horizontal*, *Arco / Medidor*, *Gráfico ao vivo* e *Minimalista*) + modo **Minimalista (sem fundo)**.
+  - Alinhamento magnético, seleção múltipla com **`Ctrl + Clique`** para mover grupos e exclusão rápida no hover.
+  - **Cores dinâmicas**, **cor adaptativa** (ícone do app ativo ou capa do player) e **cor fixa**.
+- **Player de mídia do Windows:** integração nativa com Spotify, YouTube e players do sistema, com capa, título, artista, ícone do app, barra de progresso, 3 estilos visuais, controles interativos e exibição automática ao tocar mídia.
+- **Orientação física da tela (0° / 180°):** gira o conteúdo enviado ao display conforme a instalação no gabinete sem alterar as prévias do aplicativo.
+- **Prévia no tamanho real (1:1):** visualize exatamente como ficará na tela física.
+- **Jogos & Slideshow:** busca automática de artes horizontais, galeria selecionável, slideshow com transições e contador de FPS personalizável por jogo.
+- **Tela de descanso:** defina uma imagem salva diretamente no display Framme para aparecer ao ligar o PC ou ao fechar o app.
