@@ -2,6 +2,12 @@
 
 Todas as atualizações oficiais do **Framme App** são registradas aqui.
 
+## [v.1.0.2] - 2026-12-08
+
+### Melhorias e correções
+- **Formatação nas notas de atualização:** a janela de atualização agora renderiza títulos, **negrito**, trechos de código e links corretamente.
+- **Reinício limpo após atualização automática:** corrigido o erro de DLL temporária ao reabrir o aplicativo automaticamente após baixar e instalar uma nova versão.
+
 ## [v.1.0.1] - 2026-12-08
 
 ### Novidades

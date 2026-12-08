@@ -47,7 +47,7 @@ Não precisa instalar nada além do próprio aplicativo — ele já vem pronto e
 
 1. **Baixe o instalador:**
    - Acesse a página de **[Releases (Última versão)](https://github.com/brunogbrl/framme-app/releases/latest)**.
-   - Na seção **Assets** (no final da página), clique em **`FrammeApp-Setup-1.0.1.exe`** (ou o arquivo `FrammeApp-Setup-*.exe` mais recente) para baixar.
+   - Na seção **Assets** (no final da página), clique em **`FrammeApp-Setup-1.0.2.exe`** (ou o arquivo `FrammeApp-Setup-*.exe` mais recente) para baixar.
 2. **Instale o Framme App:**
    - Dê um duplo clique no instalador baixado.
    - Se o Windows exibir o aviso **Windows protegeu o computador (SmartScreen)**, clique em **"Mais informações"** e depois em **"Executar assim mesmo"**.
