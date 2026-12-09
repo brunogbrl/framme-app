@@ -2,6 +2,21 @@
 
 Todas as atualizações oficiais do **Framme App** são registradas aqui.
 
+## [v.1.0.5] - 2026-12-09
+
+### Novidades
+- **Equalizador reativo ao áudio:** barras animadas em tempo real sincronizadas com o som do Windows (Spotify, YouTube, jogos) no estilo **Equalizador reativo** do Player de mídia e nos novos widgets **Equalizador de áudio** (*Barras* e *Espelhado*) e **Player + Equalizador** na Biblioteca de Widgets.
+- **Escala proporcional em todos os widgets:** removido o limite de tamanho de fonte ao expandir widgets — Hora, Data, FPS, GPU, CPU, RAM, Clima, Criptomoedas, Câmbio, App ativo e Mídia agora crescem preenchendo toda a caixa selecionada.
+- **Opções do widget de Hora:** novos interruptores para ativar/desativar o título **"HORA"** e **Mostrar segundos** (`HH:MM:SS` ou `HH:MM`).
+- **Aba Ajuda:** canais oficiais do Framme App (**Instagram `@framme.app`** e **GitHub · Framme App**) com ícones oficiais e guia de atalhos (`Del`, `Ctrl+Z`, `Ctrl+Y`, `Ctrl+Clique`).
+- **Banners de jogos no Display e Descanso:** agora você pode escolher banners horizontais da sua biblioteca de jogos tanto em *Display → Imagem* quanto em *Descanso de tela*.
+
+### Melhorias e correções
+- **Biblioteca de jogos em submenu suspenso:** barra de busca rápida, seleção com 1 clique e scroll suave dentro da lista sem fechar o submenu.
+- **Player de mídia aprimorado:** modos *Capa* (mantém apenas a capa ao redimensionar), *Apenas título*, *Completo* e *Equalizador*, cor pelo ícone do app ativo e remoção da borda branca ao redor da capa.
+- **Widget de Texto e Emoji:** controle deslizante de tamanho até `120px` mantendo o modo `Auto` ao redimensionar pelos cantos e cores adaptativas (ícone/capa) corrigidas.
+- **Atalhos no editor:** suporte completo a `Del`, `Ctrl+Z` (desfazer) e `Ctrl+Y` (refazer).
+
 ## [v.1.0.4] - 2026-12-08
 
 ### Melhorias de interface e experiência
