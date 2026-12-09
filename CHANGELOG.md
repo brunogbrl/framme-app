@@ -2,6 +2,16 @@
 
 Todas as atualizações oficiais do **Framme App** são registradas aqui.
 
+## [v.1.0.4] - 2026-12-08
+
+### Melhorias de interface e experiência
+- **Prévia fixa no topo:** em *Display*, *Jogos* e *Descanso de tela*, a prévia agora fica fixa no topo enquanto você rola as configurações.
+- **Prévia física sincronizada por aba:** ao sair de *Jogos* para configurar *Display* ou *Descanso de tela*, o display físico exibe imediatamente o que você está configurando e volta ao normal ao sair de *Descanso*.
+- **Dashboard mais limpo:** removidos os botões de teste e tela preta temporária, substituídos pelo controle **Display ativado** (liga/desliga o display físico).
+- **Jogos e Biblioteca:** seleção com **1 clique** (sem botão extra), 4 jogos visíveis por vez com scroll isolado, apenas a 1ª imagem marcada por padrão no slide, alinhamento automático do FPS conforme a posição e textos simplificados (*Opacidade do Selo*, *Redefinir*).
+- **Descanso de tela:** layout responsivo em modo janela, opção **Tela desligada** apagando a luz de fundo de fato, rótulo **PC desligado** enxuto e retorno automático ao normal ao sair da aba.
+- **Visual polido:** scrollbar sem padrão quadriculado e com barra destacada, campos numéricos sem botões `+`/`-`, coordenadas removidas, submenus fecham ao rolar a página, tooltips em todos os botões e *Texto e Emoji* simplificado na biblioteca.
+
 ## [v.1.0.3] - 2026-12-08
 
 ### Correções
