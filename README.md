@@ -47,15 +47,15 @@ Não precisa instalar nada além do próprio aplicativo — ele já vem pronto e
 
 1. **Baixe o instalador:**
    - Acesse a página de **[Releases (Última versão)](https://github.com/brunogbrl/framme-app/releases/latest)**.
-   - Na seção **Assets** (no final da página), clique em **`FrammeApp-Setup-1.0.4.exe`** (ou o arquivo `FrammeApp-Setup-*.exe` mais recente) para baixar.
+   - Na seção **Assets** (no final da página), clique em **`FrammeApp-Setup-1.1.0.exe`** (ou o arquivo `FrammeApp-Setup-*.exe` mais recente) para baixar.
 2. **Instale o Framme App:**
    - Dê um duplo clique no instalador baixado.
    - Se o Windows exibir o aviso **Windows protegeu o computador (SmartScreen)**, clique em **"Mais informações"** e depois em **"Executar assim mesmo"**.
    - Siga o assistente em português (ele cria atalho no Menu Iniciar, na Área de Trabalho e registra o app no Windows sem precisar de administrador).
 3. **Conecte o seu display Framme:**
    - Abra o **Framme App** e plugue o cabo USB do seu display no computador.
-   - O aplicativo reconhece a tela automaticamente no **Dashboard**.
-   - Se o display estiver instalado invertido no gabinete, mude **Orientação** para **Invertido (180°)** no Dashboard.
+   - O aplicativo reconhece a tela automaticamente na aba **Início**.
+   - Se o display estiver instalado invertido no gabinete, mude **Orientação** para **Invertido (180°)** na aba Início.
 4. **Atualizações automáticas:**
    - Sempre que você abrir o Framme App, ele verifica automaticamente se há uma versão nova disponível e baixa/instala a atualização com 1 clique (ou manualmente em **Configurações → Atualizações**).
 
@@ -73,6 +73,8 @@ Não precisa instalar nada além do próprio aplicativo — ele já vem pronto e
   - **Player de mídia do Windows:** integração nativa com Spotify, YouTube, Apple Music, VLC e players do Windows, exibindo capa, título, artista, ícone do app, barra de progresso e controles interativos (*Anterior / Play-Pause / Próxima*) + troca automática ao tocar música.
 - **Jogos · Ao jogar:** detecção automática de jogos da Steam, artes horizontais com slideshow personalizável e contador de FPS configurável por jogo.
 - **Descanso · Desligado:** defina a imagem salva diretamente no seu display Framme para aparecer ao ligar o PC ou quando o app estiver fechado.
+- **Situações:** escolha o que aparece em cada momento (jogo, música, chamada, ao vivo, PC desligado) e a prioridade de cada uma.
+- **Letras sincronizadas, Twitch e Discord** na telinha.
 - **Atualizações automáticas:** o próprio aplicativo avisa quando há novas versões e aplica a atualização com 1 clique.
 
 ---

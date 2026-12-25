@@ -2,6 +2,25 @@
 
 Todas as atualizações oficiais do **Framme App** são registradas aqui.
 
+## [v.1.1.0] - 2026-12-25
+
+### Novidades
+- **Nova organização do aplicativo:** agora são cinco áreas: *Início*, *Situações*, *Conteúdos*, *Configurações* e *Ajuda*.
+- **Situações:** escolha o que aparece em cada momento (jogo aberto, música tocando, chamada no Discord, ao vivo, PC desligado) e defina a prioridade de cada uma.
+- **Letras sincronizadas:** a letra da música acompanha o que está tocando, verso a verso ou só a linha atual.
+- **Onda sonora reativa:** novo estilo de equalizador que se move com o som do Windows.
+- **Twitch:** canal ao vivo, chat, espectadores, seguidores e avisos rápidos na telinha, sem precisar informar senha.
+- **Discord:** estado do microfone e do fone, chamada de voz e quem está falando.
+- **Novos widgets de Twitch, Discord e letras** na Biblioteca de Widgets.
+- **Central de Ajuda:** guias passo a passo com imagens dentro do aplicativo.
+
+### Relógio e Wi-Fi
+- **Relógio com o PC desligado** e **Wi-Fi opcional** para acertar a hora pela internet. Estes dois recursos dependem da versão do firmware do seu Framme; o painel de Wi-Fi avisa quando o aparelho ainda não tem suporte. Esta atualização muda só o aplicativo do Windows, não o firmware.
+
+### Melhorias
+- Editor de widgets, jogos e banners revisados.
+- Seus layouts e configurações da versão anterior são mantidos.
+
 ## [v.1.0.5] - 2026-12-09
 
 ### Novidades
